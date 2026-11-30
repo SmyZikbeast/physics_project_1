@@ -1,0 +1,5 @@
+L0_m,m_c_kg,critical_mass_kg,above_boundary,overtakes_stone,maximum_gap_m
+15.0,22.0,18.375,True,True,0.05229483999413809
+30.0,30.0,36.75,False,False,0.0
+30.0,45.0,36.75,True,True,0.2206070384840828
+60.0,60.0,73.5,False,False,0.0
